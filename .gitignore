@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+powerbi/retail_sales_dashboard.pbix
